@@ -1,5 +1,3 @@
-# Getting Started
-
 This guide will walk you through installing the library and building your first basic HyperIsland notification.
 
 ## 1. Add the Dependency
