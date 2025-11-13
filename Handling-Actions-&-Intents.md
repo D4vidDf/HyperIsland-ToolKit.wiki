@@ -42,7 +42,7 @@ val appOpenAction = HyperAction(
 
 This creates a button with only text. The builder automatically handles the placeholder icon.
 
-``Kotlin
+```Kotlin
 // Create the PendingIntent
 val closeIntent = PendingIntent.getBroadcast(
     context, 1, Intent(context, MyReceiver::class.java).setAction("CLOSE_ACTION"),
